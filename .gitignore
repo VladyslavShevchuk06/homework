@@ -26,10 +26,7 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
-.env
-.env.local
 .env.*.local
-.env.test
 
 # playwright
 test/e2e/.auth/
@@ -39,7 +36,6 @@ playwright-report/
 /playwright/.cache/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -47,3 +43,4 @@ playwright-report/
 # OS
 .DS_Store
 Thumbs.db
+config.bat
